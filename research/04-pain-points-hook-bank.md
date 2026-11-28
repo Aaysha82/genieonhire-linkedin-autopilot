@@ -3,6 +3,7 @@
 Feature sources:
 - Features you described: live tracking, attendance every 10 minutes, check-in and check-out, POC per group, POC attendance at start and end, dress code check, training initiative.
 - Public site (How It Works): verification call, reliability score, no-show history, WhatsApp group, app check-in 1 hour before, arrival 30 minutes early, Cashfree payout within 7 days, experience certificate within 10 days, public profile with reviews and ratings.
+- Confirmed by owner: wrong dress code is checked and fined.
 - I could not open the dashboard (https://genieonhire.com/dashboard/8732) because it needs a login. Features visible only there are not included.
 
 Each line is a pain point written so it can open a post. Audience tags:
@@ -66,6 +67,10 @@ Each line is a pain point written so it can open a post. Audience tags:
 43. [GENIE] Nobody told you the dress code, and now you're turned away at the gate.
 44. [ORG] The first impression of your brand is the person at the registration desk.
 45. [ORG] Dress code is checked when they arrive, not when the client complains.
+45a. [ORG] Wrong dress code has no consequence at most agencies. At GOH it gets fined.
+45b. [ORG] "Sorry, I forgot" stops being an excuse when there's a fine for the wrong dress code.
+45c. [GENIE] Dressing right isn't optional. It's part of being a professional, and GOH treats it that way.
+45d. [ALL] A dress code without a fine is just a suggestion.
 
 ## 7. Verification, reliability score and no-show history
 46. [ORG] Every agency promises "verified staff". Verified how?
@@ -143,7 +148,7 @@ Each line is a pain point written so it can open a post. Audience tags:
 | Present but not working | Automatic attendance every 10 minutes |
 | Proxy or replacement staff | POC attendance at start and end, plus verification |
 | Chaos and no single owner | One POC per group + WhatsApp group |
-| Wrong outfits | Dress code check on arrival |
+| Wrong outfits | Dress code check + fine for wrong dress code (confirmed by owner) |
 | Repeat no-shows | Reliability score + no-show history |
 | Late or unclear pay | Payout within 7 days via Cashfree (bank or UPI) |
 | No proof of experience | Experience certificate in 10 days + public profile |

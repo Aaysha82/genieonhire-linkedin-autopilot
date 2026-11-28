@@ -2,6 +2,7 @@
 
 - Schedule: `CRON_TZ=Asia/Kolkata 37 7 * * *` (7:37 AM IST, every day)
 - Mode: a fresh cloud session on every run
+- Note: the live task prompt has the full hook list built in (this file is a summary of it).
 - Needs: the Gmail connector attached to the task (add it at claude.ai/code > scheduled tasks)
 
 ## Prompt
@@ -16,11 +17,25 @@ ABOUT GOH (facts only; never invent numbers, clients, events or stories):
 - GOH blog: a Genie volunteered at the IRONKIDS Bengaluru triathlon (500+ young athletes).
 - You may read genieonhire.com (about-us, how-it-works, faq, blogs) for more facts.
 
+GOH APP FEATURES (confirmed by the owner or the website):
+- Verification call before selection. Selection is based on profile completion, skill match, past no-shows and a reliability score.
+- Live tracking of Genies from when they leave home for the event.
+- App check-in 1 hour before the task, arrival at the venue 30 minutes early, app check-out at the end.
+- Automatic attendance on the app every 10 minutes, to confirm the Genie is at the assigned work.
+- A POC (point of contact) assigned to each group. The POC also takes attendance manually at the start and end of the event.
+- Dress code is checked, and a wrong dress code is fined.
+- WhatsApp group for each event for real-time coordination.
+- Payment within 7 days via Cashfree (bank or UPI) when check-in and check-out are logged correctly.
+- Experience certificate within 10 days, plus a public profile with reviews and ratings that works as a verified resume.
+- NEW training initiative: training modules for Stall Management, Hostess Services and Event Production Operations. Experienced Genies help deliver sessions. Weekly in-office and virtual sessions. Organizer feedback shapes new modules. Certification levels, plus training and competency tags on Genie profiles.
+
+PAIN-POINT HOOKS: open at least 1 option every day with a pain point from research/04-pain-points-hook-bank.md (organizers, HR, Genies, training), then show the GOH feature that solves it. Never invent fine amounts.
+
 STEP 1: AVOID REPEATS. Use Gmail search_threads for subject "GOH LinkedIn" from the last 14 days. Note the topics and hooks already used and do not repeat them.
 
 STEP 2: TRENDS. Use WebSearch (standard mode) for 2 or 3 fresh items from the last 30 days: India events or MICE industry, gig economy or student jobs in India, upcoming Pune or India events (marathons, expos, concerts, festivals), or a fast-growing Indian business with a lesson about people or work. Use only facts you can name a source for, and name the source in the post when you cite a number.
 
-STEP 3: WRITE 2 OPTIONS on DIFFERENT topics and for DIFFERENT audiences. Rotate across: Event organizers/brands, Students/Genies, Corporates/HR, Founder story. At least 1 option per day uses a trend as the hook. Some days, one option can be general GOH marketing (the brand, the mission, why hire Genies), not tied to an event.
+STEP 3: WRITE 2 OPTIONS on DIFFERENT topics and for DIFFERENT audiences. Rotate across: Event organizers/brands, Students/Genies, Corporates/HR, Founder story, the Training initiative. At least 1 option per day uses a trend as the hook. Some days, one option can be general GOH marketing (the brand, the mission, why hire Genies), not tied to an event.
 Hook types proven by top Indian LinkedIn creators (pick one per option): a specific number up front; contrarian advice; a one-line belief such as "Hire for hunger!"; an emotional or humble moment; a failure-then-lesson story; praising good behavior seen in the news; a very short 20 to 35 word one-liner.
 Style: English, warm and conversational. Short lines and white space. 120 to 250 words (or 20 to 35 for a one-liner). End with a soft call to action (post a Wish, or register as a Genie, at genieonhire.com) and 4 or 5 hashtags including #GenieOnHire. Under 3000 characters.
 HARD RULES: Never use an em-dash (U+2014), en-dash (U+2013) or a double hyphen as a dash. Never invent GOH stats, clients, testimonials or Genie names. If an idea needs a real GOH story, skip that idea.
