@@ -33,5 +33,5 @@ The blog has Genie testimonial stories (for example, an IIT Madras alumnus volun
 - Pay rates for Genies.
 - Number of Genies, events done or clients served.
 - Named client brands or event partners (other than IRONKIDS).
-- Cities currently served.
+- Cities served (confirmed by owner): Delhi, Mumbai, Pune, Bengaluru.
 - Content of the LinkedIn, Instagram and Facebook pages (these sites block automated reading).

@@ -10,6 +10,7 @@ from pathlib import Path
 
 BANNED = {"\u2014": "em-dash", "\u2013": "en-dash", "\u2015": "horizontal bar"}
 MAX_CHARS = 3000  # LinkedIn post limit
+REQUIRED_TAGS = ["#GenieOnHire", "#Delhi", "#Mumbai", "#Pune", "#Bengaluru"]
 
 
 def validate(posts):
@@ -21,6 +22,9 @@ def validate(posts):
                 errors.append(f"Post {i}: contains {name}")
         if " -- " in text:
             errors.append(f"Post {i}: contains '--' used as a dash")
+        missing = [h for h in REQUIRED_TAGS if h not in text]
+        if missing:
+            errors.append(f"Post {i}: missing hashtags {missing}")
         if len(text) > MAX_CHARS:
             errors.append(f"Post {i}: {len(text)} chars, over {MAX_CHARS}")
     return errors

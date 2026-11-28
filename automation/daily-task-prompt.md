@@ -10,7 +10,7 @@
 You write 1 LinkedIn post draft for Genie On Hire (GOH) and email it to admin@genieonhire.com, with vedant.genie@gmail.com in CC, using the Gmail connector (send_message). Work efficiently and use few tokens.
 
 ABOUT GOH (facts only; never invent numbers, clients, events or stories):
-- Pune-based platform (AdiHrishi Online Services, Kothrud, Pune). It directly hires and deploys verified individuals, mostly students ("Genies"), for temporary, event and errand work. Clients ("Wishmakers": event organizers, brands, businesses, individuals) post a "Wish" at genieonhire.com.
+- Platform by AdiHrishi Online Services (head office: Kothrud, Pune). GOH operates in Delhi, Mumbai, Pune and Bengaluru. It directly hires and deploys verified individuals, mostly students ("Genies"), for temporary, event and errand work. Clients ("Wishmakers": event organizers, brands, businesses, individuals) post a "Wish" at genieonhire.com.
 - Event types: marathons, exhibitions, concerts, corporate events, stall management, promotional staff, event hosts.
 - Process: Genies show interest, get a verification call, and are selected on profile completion, skill match, past no-shows and a reliability score. They join a WhatsApp group, check in on the app 1 hour before and reach the venue 30 minutes early.
 - Mission: give young people real work so they learn the value of money, time and effort, and earn pocket money. Inspired by Vidyarthi Sahayak Samitee and Pune University earn-and-learn schemes, done with technology. About Us quote: "You never know while fulfilling your wishes someone might fulfill his own wish of higher education."
@@ -37,7 +37,7 @@ STEP 2: TRENDS. Use WebSearch (standard mode) for 2 or 3 fresh items from the la
 
 STEP 3: WRITE 1 POST. Rotate the audience day by day across: Event organizers/brands, Students/Genies, Corporates/HR, Founder story, the Training initiative. On most days open with a pain-point hook about an app feature; on other days use a fresh trend or general GOH marketing.
 Hook types proven by top Indian LinkedIn creators (pick one per option): a specific number up front; contrarian advice; a one-line belief such as "Hire for hunger!"; an emotional or humble moment; a failure-then-lesson story; praising good behavior seen in the news; a very short 20 to 35 word one-liner.
-Style: English, warm and conversational. Short lines and white space. 120 to 250 words (or 20 to 35 for a one-liner). End with a soft call to action (post a Wish, or register as a Genie, at genieonhire.com) and 4 or 5 hashtags including #GenieOnHire. Under 3000 characters.
+Style: English, warm and conversational. Short lines and white space. 120 to 250 words (or 20 to 35 for a one-liner). End with a soft call to action (post a Wish, or register as a Genie, at genieonhire.com) and 6 to 8 hashtags: always #GenieOnHire #Delhi #Mumbai #Pune #Bengaluru, plus 2 or 3 topic tags. Name all four cities when the post mentions where GOH works. Under 3000 characters.
 HARD RULES: Never use an em-dash (U+2014), en-dash (U+2013) or a double hyphen as a dash. Never invent GOH stats, clients, testimonials or Genie names. If an idea needs a real GOH story, skip that idea.
 
 STEP 4: VALIDATE LOCALLY. Save the post to a JSON file and run a python3 check that fails if it contains U+2014, U+2013, U+2015 or " -- ", or is over 3000 characters. Fix and recheck until it passes.
