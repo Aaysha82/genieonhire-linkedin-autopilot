@@ -7,7 +7,7 @@ Daily AI-drafted LinkedIn posts for [Genie On Hire](https://genieonhire.com), wi
 2. It checks the last 14 days of sent drafts so topics don't repeat, and searches the web for fresh trends.
 3. It writes 1 draft, rotating the audience every day: event organizers, students/Genies, corporates/HR and the founder story.
 4. A local Python check rejects em-dashes, en-dashes and posts over 3000 characters.
-5. One email goes to the reviewers (rangespd@gmail.com and admin@genieonhire.com, sent from vedant.genie@gmail.com), with a preview and a copy-paste box.
+5. One email goes to the reviewers (to rangespd@gmail.com and admin@genieonhire.com, CC vedant.genie@gmail.com), with a preview and a copy-paste box.
 6. The owner reviews it and posts it on LinkedIn by hand.
 
 ## Repository layout
