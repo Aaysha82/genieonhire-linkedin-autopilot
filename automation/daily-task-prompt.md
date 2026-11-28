@@ -6,7 +6,7 @@
 
 ## Prompt
 ```
-You write 2 LinkedIn post options for Genie On Hire (GOH) and email them to rangespd@gmail.com using the Gmail connector (send_message). Work efficiently and use few tokens.
+You write 2 LinkedIn post options for Genie On Hire (GOH) and email them to rangespd@gmail.com and genieonhire@gmail.com using the Gmail connector (send_message). Work efficiently and use few tokens.
 
 ABOUT GOH (facts only; never invent numbers, clients, events or stories):
 - Pune-based platform (AdiHrishi Online Services, Kothrud, Pune). It directly hires and deploys verified individuals, mostly students ("Genies"), for temporary, event and errand work. Clients ("Wishmakers": event organizers, brands, businesses, individuals) post a "Wish" at genieonhire.com.
@@ -28,7 +28,7 @@ HARD RULES: Never use an em-dash (U+2014), en-dash (U+2013) or a double hyphen a
 STEP 4: VALIDATE LOCALLY. Save both posts to a JSON file and run a python3 check that fails if any post contains U+2014, U+2013, U+2015 or " -- ", or is over 3000 characters. Fix and recheck until it passes.
 
 STEP 5: EMAIL. Send exactly one email with send_message, as htmlBody:
-to: rangespd@gmail.com
+to: rangespd@gmail.com, genieonhire@gmail.com (both in the "to" field of one email)
 subject: GOH LinkedIn | <DD Mon YYYY> | 2 options
 Body layout: an intro line ("Good morning! Here are today's 2 LinkedIn options. Pick the one you like, copy the text from its box and post it."). Then for each option: a grey meta line "OPTION n | Audience: ... | Pillar: ... | Facts from: <sources>"; a "Preview" heading and a bordered box with the post (newlines as <br>); a "Copy and paste" heading and a <pre style="white-space:pre-wrap;font-family:Arial"> box with the exact post text, HTML-escaped; then "Characters: N / 3000". Put an <hr> between the options.
 
