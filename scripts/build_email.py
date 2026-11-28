@@ -8,7 +8,7 @@ import json
 import sys
 from pathlib import Path
 
-BANNED = {"—": "em-dash", "–": "en-dash", "―": "horizontal bar"}
+BANNED = {"\u2014": "em-dash", "\u2013": "en-dash", "\u2015": "horizontal bar"}
 MAX_CHARS = 3000  # LinkedIn post limit
 
 
