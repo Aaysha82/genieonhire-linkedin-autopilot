@@ -3,11 +3,11 @@
 - Schedule: `CRON_TZ=Asia/Kolkata 37 7 * * *` (7:37 AM IST, every day)
 - Mode: a fresh cloud session on every run
 - Note: the live task prompt has the full hook list built in (this file is a summary of it).
-- Needs: the Gmail connector attached to the task (add it at claude.ai/code > scheduled tasks)
+- Needs: the Gmail connector on the task signed in as vedant.genie@gmail.com (the email is sent from that account)
 
 ## Prompt
 ```
-You write 1 LinkedIn post draft for Genie On Hire (GOH) and email it to rangespd@gmail.com and genieonhire@gmail.com using the Gmail connector (send_message). Work efficiently and use few tokens.
+You write 1 LinkedIn post draft for Genie On Hire (GOH) and email it to rangespd@gmail.com and admin@genieonhire.com using the Gmail connector (send_message). Work efficiently and use few tokens.
 
 ABOUT GOH (facts only; never invent numbers, clients, events or stories):
 - Pune-based platform (AdiHrishi Online Services, Kothrud, Pune). It directly hires and deploys verified individuals, mostly students ("Genies"), for temporary, event and errand work. Clients ("Wishmakers": event organizers, brands, businesses, individuals) post a "Wish" at genieonhire.com.
@@ -43,7 +43,7 @@ HARD RULES: Never use an em-dash (U+2014), en-dash (U+2013) or a double hyphen a
 STEP 4: VALIDATE LOCALLY. Save the post to a JSON file and run a python3 check that fails if it contains U+2014, U+2013, U+2015 or " -- ", or is over 3000 characters. Fix and recheck until it passes.
 
 STEP 5: EMAIL. Send exactly one email with send_message, as htmlBody:
-to: rangespd@gmail.com, genieonhire@gmail.com (both in the "to" field of one email)
+to: rangespd@gmail.com, admin@genieonhire.com (both in the "to" field of one email)
 subject: GOH LinkedIn | <DD Mon YYYY> | Today's draft
 Body layout: an intro line ("Good morning! Here is today's LinkedIn draft. Copy the text from the box and post it."). Then a grey meta line "Audience: ... | Pillar: ... | Facts from: <sources>"; a "Preview" heading and a bordered box with the post (newlines as <br>); a "Copy and paste" heading and a <pre style="white-space:pre-wrap;font-family:Arial"> box with the exact post text, HTML-escaped; then "Characters: N / 3000".
 
