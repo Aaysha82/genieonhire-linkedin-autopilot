@@ -16,6 +16,7 @@ Daily AI-drafted LinkedIn posts for [Genie On Hire](https://genieonhire.com), wi
 | `research/01-business-snapshot.md` | Business model from genieonhire.com (facts only, with gaps listed) |
 | `research/02-india-creators-shortlist.md` | First shortlist of Indian creators |
 | `research/03-creator-analysis-and-idea-bank.md` | Top 20 Indian creators, hook patterns, market trends, the GOH idea bank |
+| `research/04-pain-points-hook-bank.md` | 100 pain-point hooks mapped to GOH app features and the training initiative |
 | `research/india_creators.json` | Raw creator stats (source: MagicPost India ranking) |
 | `scripts/build_email.py` | Validator + email builder: `python3 scripts/build_email.py drafts/<file>.json out` |
 | `drafts/` | Sent drafts (JSON) |
